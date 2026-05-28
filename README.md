@@ -66,7 +66,6 @@ Derivatives of Pinyin
 Other modern varieties of Chinese
 
   - ℞ [`cantonese`](https://github.com/rime/rime-cantonese): 粵語拼音 / Cantonese
-  - ℞ [`jyutping`](https://github.com/rime/rime-jyutping): 粵拼（無聲調） / Cantonese (without tones)
   - ℞ [`wugniu`](https://github.com/rime/rime-wugniu): 上海吳語 / Wu (Shanghainese)
   - ℞ [`soutzoe`](https://github.com/rime/rime-soutzoe): 蘇州吳語 / Wu (Suzhounese)
 
@@ -126,10 +125,10 @@ You can then add packages from all the great Rime developers on GitHub by specif
 a list of package names or refer to packages by `<user>/<repo>`:
 
 ```sh
-bash rime-install jyutping lotem/rime-zhung acevery/rime-zhengma
+bash rime-install cantonese lotem/rime-zhung acevery/rime-zhengma
 
 # optionally, specific a branch by appending "@<branch-name>"
-bash rime-install jyutping@master lotem/rime-zhung@master
+bash rime-install cantonese@main lotem/rime-zhung@master
 ```
 
 Lastly, it's also possible to install other author's Rime configuration from a
@@ -201,7 +200,7 @@ You can use the installer script to download and install ZIP packages from GitHu
 2. Run `rime-install.bat` in the command line. The command takes a list of packages to install as arguments.
 
 ```batch
-rime-install :preset combo-pinyin jyutping wubi
+rime-install :preset combo-pinyin cantonese wubi
 ```
 
 3. Drag downloaded ZIP packages from GitHub onto the shortcut to do offline install.

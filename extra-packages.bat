@@ -5,7 +5,6 @@ set package_list=%package_list%^
  double-pinyin^
  emoji^
  ipa^
- jyutping^
  middle-chinese^
  pinyin-simp^
  scj^

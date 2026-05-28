@@ -14,7 +14,6 @@ double-pinyin={preset,supplement}/double_pinyin*
 emoji=supplement/emoji.*
 essay=essay.* make_essay.*
 ipa=supplement/ipa_xsampa.*
-jyutping=supplement/jyutping.*
 luna-pinyin=preset/luna_pinyin.*
 middle-chinese=supplement/{zyenpheng,sampheng}.*
 pinyin-simp=supplement/pinyin_simp.*
